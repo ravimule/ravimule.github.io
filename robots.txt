@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ravimule.co.in/sitemap.xml
